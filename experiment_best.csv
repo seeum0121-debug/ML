@@ -1,0 +1,6 @@
+model,descriptor,params,n_features,train_bal_acc,cv_bal_acc_mean,cv_bal_acc_std,overfit_gap
+RF,2D+Morgan,"Optuna: {'n_estimators': 299, 'max_depth': 15, 'min_samples_split': 10, 'k': 99}",99,,0.7372783687943263,,
+XGBoost,2D+Morgan,"Optuna: {'n_estimators': 73, 'max_depth': 3, 'learning_rate': 0.017686586352486936, 'k': 87}",87,,0.7226950354609929,,
+SVM,2D+Morgan,"Optuna: {'C': 45.832406180902815, 'kernel': 'linear', 'k': 65}",65,,0.7034574468085106,,
+LogReg,2D+Morgan,C=5,30,0.7349929378531074,0.7011968085106383,0.03398796737392446,0.03379612934246912
+MLP,2D+Morgan,"hidden_layer_sizes=(20,), alpha=0.5, activation=logistic",30,0.7286370056497176,0.6799202127659575,0.029032977361235706,0.048716792883760074
